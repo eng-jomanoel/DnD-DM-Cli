@@ -1,0 +1,31 @@
+[
+  {
+    "id": "monster-goblin",
+    "name": "Goblin",
+    "size": "Small",
+    "type": "Humanoid",
+    "ac": 15,
+    "hp": 7,
+    "speed": "30 ft.",
+    "str": 8, "dex": 14, "con": 10, "int": 10, "wis": 8, "cha": 8,
+    "traits": [
+      { "name": "Nimble Escape", "description": "The goblin can take the Disengage or Hide action as a bonus action on each of its turns." }
+    ],
+    "actions": [
+      { "name": "Scimitar", "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage." }
+    ]
+  },
+  {
+    "id": "monster-red-dragon-wyrmling",
+    "name": "Red Dragon Wyrmling",
+    "size": "Medium",
+    "type": "Dragon",
+    "ac": 17,
+    "hp": 75,
+    "speed": "30 ft., climb 30 ft., fly 60 ft.",
+    "str": 19, "dex": 10, "con": 17, "int": 12, "wis": 11, "cha": 15,
+    "actions": [
+      { "name": "Fire Breath", "description": "The dragon exhales fire in a 15-foot cone. Each creature in that area must make a DC 13 Dexterity saving throw, taking 24 (7d6) fire damage on a failed save, or half as much damage on a successful one." }
+    ]
+  }
+]

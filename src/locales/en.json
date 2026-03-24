@@ -4,6 +4,9 @@
     "combat": "Combat Tracker",
     "campaign": "Campaign Manager",
     "rules": "Rules Reference",
+    "spells": "Spells",
+    "monsters": "Monsters",
+    "items": "Items",
     "settings": "Settings",
     "exit": "Exit"
   },
