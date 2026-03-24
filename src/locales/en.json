@@ -1,0 +1,15 @@
+{
+  "menu": {
+    "title": "DM CLI Tool",
+    "combat": "Combat Tracker",
+    "campaign": "Campaign Manager",
+    "rules": "Rules Reference",
+    "settings": "Settings",
+    "exit": "Exit"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language: English",
+    "back": "Back"
+  }
+}

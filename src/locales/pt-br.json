@@ -1,0 +1,15 @@
+{
+  "menu": {
+    "title": "Ferramenta DM CLI",
+    "combat": "Rastreador de Combate",
+    "campaign": "Gerenciador de Campanha",
+    "rules": "Referência de Regras",
+    "settings": "Configurações",
+    "exit": "Sair"
+  },
+  "settings": {
+    "title": "Configurações",
+    "language": "Idioma: Português",
+    "back": "Voltar"
+  }
+}
