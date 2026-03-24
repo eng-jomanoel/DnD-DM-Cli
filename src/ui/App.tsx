@@ -3,6 +3,7 @@ import { Box, Text, useApp } from 'ink';
 import { useTranslation } from 'react-i18next';
 import { MainMenu } from './MainMenu';
 import { RulesBrowser } from './RulesBrowser';
+import { CombatTracker } from './CombatTracker';
 import SelectInput from 'ink-select-input';
 import { configService } from '../services/config';
 import '../services/i18n'; // Ensure i18n is initialized
@@ -32,6 +33,8 @@ export const App: React.FC = () => {
 				return <MainMenu onSelect={handleMenuSelect} />;
 			case 'rules':
 				return <RulesBrowser onBack={() => setView('menu')} />;
+			case 'combat':
+				return <CombatTracker onBack={() => setView('menu')} />;
 			case 'settings':
 				return (
 					<Box flexDirection="column" margin={1}>

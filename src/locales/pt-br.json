@@ -14,5 +14,22 @@
     "title": "Configurações",
     "language": "Idioma: Português",
     "back": "Voltar"
+  },
+  "combat": {
+    "add_title": "Adicionar Combatente",
+    "add_manual": "Entrada Manual",
+    "add_rules": "Das Regras",
+    "add_manual_title": "Detalhes da Entrada Manual",
+    "confirm": "Confirmar / Adicionar",
+    "search_monster": "Buscar Monstro",
+    "list_title": "Ordem do Round",
+    "next": "Próximo Turno",
+    "prev": "Turno Anterior",
+    "add": "Adicionar Participante",
+    "select": "Selecionar para Editar",
+    "edit_hp": "Atualizar PV (+/-)",
+    "edit_init": "Definir Iniciativa",
+    "edit_cond": "Alternar Condição",
+    "remove": "Remover do Combate"
   }
 }

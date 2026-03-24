@@ -14,5 +14,22 @@
     "title": "Settings",
     "language": "Language: English",
     "back": "Back"
+  },
+  "combat": {
+    "add_title": "Add Combatant",
+    "add_manual": "Manual Entry",
+    "add_rules": "From Rules Engine",
+    "add_manual_title": "Manual Entry Details",
+    "confirm": "Confirm / Add",
+    "search_monster": "Search Monster",
+    "list_title": "Round Order",
+    "next": "Next Turn",
+    "prev": "Prev Turn",
+    "add": "Add Participant",
+    "select": "Select to Edit",
+    "edit_hp": "Update HP (+/-)",
+    "edit_init": "Set Initiative",
+    "edit_cond": "Toggle Condition",
+    "remove": "Remove from Combat"
   }
 }
